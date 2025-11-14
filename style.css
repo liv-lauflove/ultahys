@@ -1,0 +1,142 @@
+/* body {
+  background-color: #111;
+} */
+
+
+
+
+
+
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: content-box;
+  overflow: hidden;
+}
+
+body {
+  background-color: #333;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* #confetti-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+} */
+
+/* .card {
+  background-color: #fff;
+  max-width: 700px;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  padding: 2rem;
+}
+.card p {
+  font-size: 1.2rem;
+  text-align: center;
+  margin: 0;
+  padding: 10px;
+}  */
+
+.confetti {
+  position: absolute;
+  top: 0;
+  font-size: 1.6rem;
+  animation: confetti-fall linear 5s infinite;
+}
+
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(-100%) rotate(0);
+  }
+  100% {
+    transform: translateY(100vh) rotate(180deg);
+  }
+} 
+
+
+/* frcingreygtwo4t33453yo3y6832y86y298 */
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #bad6eb;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Box untuk judul */
+.header-box {
+    background: #ffffff;
+    padding: 20px 30px;
+    margin-top: 40px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    text-align: center;
+    width: 80%;
+    max-width: 500px;
+}
+
+.header-box h1, 
+.header-box h2 {
+    margin: 10px 0;
+}
+
+/* Card box untuk login form */
+#loginForm {
+    background: #ffffff;
+    margin-top: 25px;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    width: 80%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Input style */
+#passwordInput {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* Tombol */
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    background: #3498db;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #2176b5;
+}
+
+/* Error message */
+#errorMsg {
+    margin-top: 10px;
+    font-weight: bold;
+}
