@@ -3,10 +3,180 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>ultah ys</title>
 </head>
 <body>
-    <p> tes 123</p>
-    <script src="main2.js"></script>
+<style>
+:root{
+  --primary: #fff;
+  background-image: url("pink.jpeg");
+   background-size: cover;            /* gambar menyesuaikan layar */
+        background-position: center;       /* fokus di tengah */
+        background-repeat: no-repeat;      /* agar tidak duplikat */
+        background-attachment: fixed;   
+  --bg-envelope-color: #3c3f9a;
+  --envelope-tab: #0E1A2B;
+  --envelope-cover: #0E1A2B;
+  --shadow-color: rgba(0, 0, 0, 0.2);
+  --txt-color: #444;
+  --heart-color: rgb(229, 137, 221);
+}
+body{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background: var(--bg-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.gift-row{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.container {
+  height: auto;
+  display: grid;
+  place-items: center;
+  margin-top: -350px;
+}
+.container > .envelope-wrapper {
+  background: var(--bg-envelope-color);
+  box-shadow: 0 0 40px var(--shadow-color);
+  position: relative;
+  overflow: visible;
+}
+.envelope {
+  position: relative;
+  width: 300px;
+  height: 230px;
+  overflow: visible;
+}
+.envelope-wrapper > .envelope::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  z-index: 2;
+  border-top: 130px solid var(--envelope-tab);
+  border-right: 150px solid transparent;
+  border-left: 150px solid transparent;
+  transform-origin: top;
+  transition: all 0.5s ease-in-out 0.7s;
+}
+.envelope::after{
+  content: "";
+  position: absolute;
+  z-index: 2;
+  width: 0;
+  height: 0;
+  border-top: 130px solid transparent;
+  border-right: 150px solid var(--envelope-cover);
+  border-bottom: 100px solid var(--envelope-cover);
+  border-left: 150px solid var(--envelope-cover);
+}
+.letter{
+  position: absolute;
+  right: 20%;
+  bottom: 0;
+  width: 54%;
+  height: 80%;
+  background: var(--primary);
+  text-align: center;
+  transition: all 1s ease-in-out;
+  box-shadow: 0 0 5px var(--shadow-color);
+  padding: 20px 10px;
+}
+.text{
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--txt-color);
+  text-align: left;
+  font-size: 8px;
+}
+.heart{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 15px;
+  height: 15px;
+  background: var(--heart-color);
+  z-index: 4;
+  transform: translate(-50%, -20%) rotate(-45deg);
+  transition: transform 0.5s ease-in-out 1s;
+  box-shadow: 0 1px 6px var(--shadow-color);
+  cursor: pointer;
+}
+.heart::before,
+.heart::after{
+  content: "";
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background: var(--heart-color);
+  border-radius: 50%;
+}
+.heart::before{ top: -7.5px; }
+.heart::after{ right: -7.5px; }
+
+.flap .envelope::before{ transform: rotateX(180deg); z-index: 0; }
+.flap .letter{ bottom: 100px; transform: scale(1.5); transition-delay: 1s; }
+.flap .heart{ transform: rotate(45deg); transition-delay: 0.4s; }
+
+.baca {
+    background: rgba(0, 0, 0, 0.5);
+    color: #fbd9cd;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+</style>
+
+<div class="baca">
+<h1>BACA INI DLU SE</h1>
+<p style="font-size: 20px;"> pertama utk suratnya pencet love pink biar bisa dibuka, trs sorry itu video ama envelopenya kegabung gabisa kepisah gtau knp <br> aku dah cari cara ngotak ngatik tpi ttp gbisa,gada malam tanpa aku mikirin cara fix codingannya asekk</p>
+</div>
+
+<div class="gift-row">
+    <div class="tenor-gif-embed" data-postid="8397589851678198417" data-share-method="host" data-aspect-ratio="1" data-width="20%"></div>
+    <div class="tenor-gif-embed" data-postid="7401135366299979816" data-share-method="host" data-aspect-ratio="1.12258" data-width="20%"></div>
+</div>
+
+
+<video 
+    style=
+    "
+    width: 350px; 
+    margin-top: -150px;
+    " controls autoplay src="Pharrell Williams - Happy (Official Video).mp4"></video>
+
+<div class="gift-row">
+    <div class="tenor-gif-embed" data-postid="27208717" data-share-method="host" data-aspect-ratio="1" data-width="20%"></div>
+    <div class="tenor-gif-embed" data-postid="13512094" data-share-method="host" data-aspect-ratio="1.78" data-width="20%"></div>
+</div>
+
+<script async src="https://tenor.com/embed.js"></script>
+
+<div class="container">
+  <div class="envelope-wrapper">
+    <div class="envelope">
+      <div class="letter">
+        <div class="text">
+          <strong>Dear Yose.</strong>
+          <p>met ultah yg ke 23 yakk, panjang umur, sehat selalu,</p>
+        </div>
+      </div>
+    </div>
+    <div class="heart"></div>
+  </div>
+</div>
+
+<script src="main2.js"></script>
 </body>
 </html>

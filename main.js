@@ -59,7 +59,7 @@ setInterval(() => {
 // ------------------------END------------------------------------
 
 
-const PASSWORD_BENAR = "yosetuabgt";
+const PASSWORD_BENAR = "yosetuabgtmen";
 
 // ambil elemen DOM setelah HTML selesai dimuat
 document.addEventListener("DOMContentLoaded", function () {

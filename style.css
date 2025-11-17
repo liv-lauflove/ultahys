@@ -2,15 +2,6 @@
   background-color: #111;
 } */
 
-
-
-
-
-
-
-
-
-
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap');
 
 * {
@@ -72,7 +63,7 @@ body {
 
 body {
     font-family: Arial, sans-serif;
-    background: #bad6eb;
+    background: #fbd9e5;
     margin: 0;
     padding: 0;
     display: flex;
@@ -82,7 +73,8 @@ body {
 
 /* Box untuk judul */
 .header-box {
-    background: #ffffff;
+    background: #fbf4eb;
+    color: #c43670;
     padding: 20px 30px;
     margin-top: 40px;
     border-radius: 12px;
@@ -99,7 +91,7 @@ body {
 
 /* Card box untuk login form */
 #loginForm {
-    background: #ffffff;
+    background: #e0a3bb;
     margin-top: 25px;
     padding: 25px 30px;
     border-radius: 12px;
@@ -125,14 +117,14 @@ button {
     border: none;
     border-radius: 8px;
     font-size: 16px;
-    background: #3498db;
-    color: white;
+    background: #efe8e0;
+    color: #e84797;
     cursor: pointer;
     transition: 0.2s;
 }
 
 button:hover {
-    background: #2176b5;
+    background: #e1d1c4;
 }
 
 /* Error message */
